@@ -1,5 +1,5 @@
 "use strict";
-const LAGER = "side-75249168";
+const LAGER = "side-db5a3181";
 const FORHAND = ["./","./icon.svg","./manifest.webmanifest","./pwa.js","./style.css","./tjenester/hagestell/","./tjenester/stein-og-mur/"];
 
 self.addEventListener("install", (e) => {
